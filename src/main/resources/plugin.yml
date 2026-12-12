@@ -1,0 +1,12 @@
+name: Plugin
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: A starter plugin with a welcome message, /spawn and /heal commands.
+commands:
+  spawn:
+    description: Teleports you to the world spawn.
+    usage: /spawn
+  heal:
+    description: Heals you to full health and feeds you.
+    usage: /heal
